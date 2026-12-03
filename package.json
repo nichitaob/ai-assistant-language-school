@@ -1,0 +1,24 @@
+{
+  "name": "school-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AI assistant for a language school: answers from the school's own documents on the website and in Telegram, books trial lessons into the CRM",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/main.ts",
+    "dev": "node --env-file-if-exists=.env --watch src/main.ts",
+    "test": "node --test",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.8.0",
+    "@hono/node-server": "2.1.8",
+    "grammy": "1.46.0",
+    "hono": "4.13.18"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "typescript": "7.0.2"
+  }
+}
